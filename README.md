@@ -15,9 +15,10 @@
 | 폴더 | 무엇 |
 |---|---|
 | `docs/install.md` | 설치. 3회차 폴더에서 복사하는 단계와 리랭커 받는 단계가 새로 있습니다 |
-| `docs/session4/` | 실습 순서(lab.md)와 과제(homework.md) |
+| `docs/session4/` | 강의자료(강의자료.pdf), 실습과 과제 한 장(실습과_과제.pdf), 실습 순서(lab.md), 과제 세부(homework.md) |
 | `docs/templates/adr.md` | 과제 ADR-003 에 쓰는 템플릿. 완성 예시는 `docs/session3/examples/01_ADR-002_인제스천_그래프.md` |
-| `notebooks/s04_hybrid.ipynb` | Hybrid 검색 20분. 수업 1~2부. Qdrant 를 열지 않습니다 |
+| `notebooks/s04_retrieval.ipynb` | Hybrid 검색. 셀 1~5 는 수업 1~2부에 쓰고 Qdrant 를 열지 않습니다. 뒤쪽 '내 질문 검색'(셀 6~11)은 Qdrant 와 리랭커를 씁니다 |
+| `notebooks/s03_ingestion.ipynb` | 3회차 노트북. 3회차 결과 파일이 없으면 '내 질문 검색'(셀 10~14)으로 `results/my_question_s03.json` 을 만듭니다 |
 | `src/finrag/index/bm25_ko.py` | 한국어 BM25. 채울 함수 `tokenize`(실습 1)가 여기 있습니다 |
 | `src/finrag/retrieval/hybrid.py` | Dense + BM25 → RRF. 채울 것 `rrf` 와 `search` 의 합치기(실습 2)가 여기 있습니다 |
 | `src/finrag/retrieval/rerank.py`, `filters.py` | Cross-Encoder 리랭커, 필터와 최신 판본 고르기. 읽기만 합니다 |

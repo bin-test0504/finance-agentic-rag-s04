@@ -2,6 +2,8 @@
 
 필수 둘, 준비 하나, 선택 하나입니다. 다음 회차 전까지 냅니다. 끝났는지는 `make check-s04` 가 **6/6** 인지로 압니다.
 
+> **이번 기수 안내.** 과제와 제출물은 [실습과_과제.pdf](실습과_과제.pdf) 를 따릅니다. 마감은 **다음 수업 시작 3시간 전**이고, 제출물에 `results/hybrid_norerank.json` · `results/rerank_sweep.json` · `results/my_question_s04.json` 이 더해집니다. 아래는 세부 절차입니다.
+
 ## 필수 1. 전체 실행 — 수업에서 끝냈으면 0분, 아니면 10분
 
 채울 자리 셋(`bm25_ko.tokenize`, `hybrid.rrf`, `hybrid.search` 의 합치기)이 채워졌으면 이렇게 끝납니다.
@@ -18,7 +20,7 @@ https://github.com/hyeonsikseo/finance-agentic-rag-s04/tree/solution/src/finrag
 
 보고 베끼는 게 아니라 **읽고 닫은 다음 자기 손으로 다시 씁니다.** 다음 회차의 에이전트가 이 검색 위에 얹히므로, 지금 이해하고 넘어가야 합니다.
 
-`results/hybrid.json` 의 `overall.mrr` 과 `overall.recall@1` 을 적어 두세요. 강사 값은 MRR 0.652(baseline 0.532), Recall@1 55.0%(baseline 40.0%)입니다. 리랭커 없이 돌렸으면 MRR 이 baseline 보다 낮게 나오고 `check-s04` 의 MRR 항목 두 개가 X 입니다. 리랭커를 받은 뒤 다시 돌리면 됩니다.
+`results/hybrid.json` 의 `overall.mrr` 과 `overall.recall@1` 을 적어 두세요. 문서 49건으로 돌린 강사 값은 MRR 0.681(baseline 0.542), Recall@1 60.0%(baseline 40.0%)입니다. 리랭커 없이 돌렸으면 MRR 이 baseline 보다 낮게 나오고 `check-s04` 의 MRR 항목 두 개가 X 입니다. 리랭커를 받은 뒤 다시 돌리면 됩니다.
 
 ## 필수 2. ADR-003 — 25분
 
@@ -58,7 +60,7 @@ https://github.com/hyeonsikseo/finance-agentic-rag-s04/tree/solution/src/finrag
 2. 커밋하고 자기 포크에 올립니다.
 
 ```bash
-git add src/finrag/index/bm25_ko.py src/finrag/retrieval/hybrid.py results/hybrid.json results/check_s04.json docs/adr/ADR-003-hybrid-retrieval.md
+git add src/finrag/index/bm25_ko.py src/finrag/retrieval/hybrid.py results/hybrid.json results/hybrid_norerank.json results/rerank_sweep.json results/my_question_s04.json results/check_s04.json docs/adr/ADR-003-hybrid-retrieval.md
 git commit -m "4회차 과제"
 git push
 ```

@@ -41,7 +41,7 @@ embeddings:
 	@ls -la data/embeddings/BAAI_bge-m3.npz
 
 notebook:
-	$(PY) -m jupyter lab notebooks/s04_hybrid.ipynb
+	$(PY) -m jupyter lab notebooks/s04_retrieval.ipynb
 
 test:
 	$(PY) -m pytest -q

@@ -32,7 +32,7 @@ make test
 
 ## 1부 · Dense 가 놓치는 것
 
-노트북 `notebooks/s04_hybrid.ipynb` 셀 1~2. 셀 번호는 코드 셀 첫 줄의 `# [셀 N]` 표시입니다. 이 노트북은 Qdrant 를 열지 않으므로 터미널과 같이 써도 됩니다.
+노트북 `notebooks/s04_retrieval.ipynb` 셀 1~2. 셀 번호는 코드 셀 첫 줄의 `# [셀 N]` 표시입니다. 셀 1~5 는 Qdrant 를 열지 않으므로 터미널과 같이 써도 됩니다.
 
 셀 2 가 3회차 `results/baseline.json` 에서 상위 5개 안에 정답을 못 넣은 문항 10개를 뽑아, 정답 청크와 baseline 이 1등으로 고른 청크를 나란히 놓습니다. 질문에 무엇이 들어 있는지 보세요.
 
